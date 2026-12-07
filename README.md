@@ -1,4 +1,5 @@
 # VKU Expense OCR — On-Device Receipt Scanner & Expense Tracker
+> **[English README](README_EN.md) · [Commercial Bundle License ($39)](https://payhip.com/b/fmt0P)**  
 > **Học phần:** Phát triển Ứng dụng Di động Đa Nền tảng (Cross-Platform Mobile App Development)  
 > **Trường:** Đại học Công nghệ Thông tin và Truyền thông Việt - Hàn (VKU), Đại học Đà Nẵng  
 > **Khoa:** Khoa Khoa học Máy tính  
